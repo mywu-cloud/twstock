@@ -41,7 +41,7 @@ MARKETS = {
     "tpex": {"name": "櫃買指數", "label": "上櫃", "chip_since": "20070423", "margin_since": "20070102"},
 }
 
-UA = {"User-Agent": "Mozilla/5.0 (QuantLab data bot; +https://stock-147.pages.dev)",
+UA = {"User-Agent": "Mozilla/5.0 (QuantLab data bot; +https://twstock-3a2.pages.dev)",
       "Accept": "application/json,text/plain,*/*"}
 SESSION = requests.Session()
 SESSION.headers.update(UA)
